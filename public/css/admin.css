@@ -1,0 +1,59 @@
+.copyright {
+    background-color: #1a252f;
+}
+
+.admin-sidebar {
+    background-color: #bc1a1a;
+}
+
+.admin-header {
+    background-color: #502c2c;
+    color: white;
+}
+
+.admin-header .profile-font {
+    color: white !important;
+}
+
+.fixed {
+    -ms-flex: 0 0 250px;
+    flex: 0 0 250px;
+}
+
+.content-grey {
+    background-color: #f8f9fc;
+}
+
+hr {
+    margin-top: 0.8em;
+    margin-bottom: 0.8em;
+}
+
+.img-profile {
+    height: 3rem;
+    width: 3rem;
+    object-fit: cover;
+    object-position: 75% 35%;
+}
+
+.profile-font {
+    color: #858796 !important;
+    font-size: 80%;
+    font-weight: 400;
+}
+
+.card-header {
+    background-color: #f8f9fc;
+    border-bottom: 1px solid #e3e6f0;
+}
+
+.btn-back-home {
+    background-color: #502c2c;
+    color: white;
+    border: none;
+}
+
+.btn-back-home:hover {
+    background-color: #351c1c;
+    color: white;
+}
