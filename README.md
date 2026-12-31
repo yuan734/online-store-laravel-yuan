@@ -1,5 +1,9 @@
 # Online Store - Laravel
 
+## 📸 Screenshot
+
+![Halaman Utama Toko Yuan](docs/toko-yuan.png)
+
 Aplikasi web toko online berbasis **Laravel** yang dirancang untuk memudahkan pengelolaan produk, transaksi pembelian, dan manajemen pelanggan dalam satu sistem.
 
 ## ✨ Fitur Utama
