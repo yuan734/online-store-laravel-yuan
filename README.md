@@ -33,3 +33,13 @@ Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer lokal:
    ```bash
    git clone [https://github.com/yuan734/online-store-laravel-yuan.git](https://github.com/yuan734/online-store-laravel-yuan.git)
    cd online-store-laravel-yuan
+
+## 🔐 Akun Demo / Dummy Admin
+
+Akun di bawah ini dibuat otomatis melalui `AdminSeeder` (dijalankan lewat `php artisan db:seed` atau `php artisan migrate --seed`) untuk keperluan pengujian lokal saja:
+
+| Peran | Email | Password |
+| :--- | :--- | :--- |
+| Admin | `admin@tokoyuan.com` | `password123` |
+
+> **Catatan keamanan:** Kredensial ini hanya untuk *testing* di lingkungan lokal/pengembangan. Jangan gunakan email atau *password* yang sama dengan akun produksi/layanan asli, dan ganti kredensialnya sebelum *deploy* ke server publik.
